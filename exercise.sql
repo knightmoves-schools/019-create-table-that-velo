@@ -1,1 +1,6 @@
 -- Add your SQL here
+CREATE TABLE Department (
+  ID INTEGER PRIMARY KEY,
+  BRANCH TEXT,
+  BUDGET REAL
+);
